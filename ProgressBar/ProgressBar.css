@@ -1,0 +1,182 @@
+/* Progress Container */
+.progress-container {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+/* Progress Header */
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.progress-label {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #374151;
+}
+
+.progress-percent {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+/* Progress Bar Wrapper */
+.progress-bar-wrapper {
+  width: 100%;
+  background-color: #e5e7eb;
+  border-radius: 100px;
+  overflow: hidden;
+  position: relative;
+}
+
+/* Sizes */
+.progress-small {
+  height: 8px;
+}
+
+.progress-medium {
+  height: 12px;
+}
+
+.progress-large {
+  height: 20px;
+}
+
+/* Progress Bar */
+.progress-bar {
+  height: 100%;
+  transition: width 0.4s ease;
+  border-radius: 100px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Screen reader only text */
+.progress-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Colors */
+.progress-primary {
+  background-color: #3b82f6;
+}
+
+.progress-success {
+  background-color: #10b981;
+}
+
+.progress-warning {
+  background-color: #f59e0b;
+}
+
+.progress-danger {
+  background-color: #ef4444;
+}
+
+.progress-purple {
+  background-color: #a855f7;
+}
+
+/* Gradient Variant */
+.progress-primary.progress-gradient {
+  background: linear-gradient(90deg, #3b82f6, #60a5fa);
+}
+
+.progress-success.progress-gradient {
+  background: linear-gradient(90deg, #10b981, #34d399);
+}
+
+.progress-warning.progress-gradient {
+  background: linear-gradient(90deg, #f59e0b, #fbbf24);
+}
+
+.progress-danger.progress-gradient {
+  background: linear-gradient(90deg, #ef4444, #f87171);
+}
+
+.progress-purple.progress-gradient {
+  background: linear-gradient(90deg, #a855f7, #c084fc);
+}
+
+/* Striped Pattern */
+.progress-striped {
+  background-image: linear-gradient(45deg,
+      rgba(255, 255, 255, 0.15) 25%,
+      transparent 25%,
+      transparent 50%,
+      rgba(255, 255, 255, 0.15) 50%,
+      rgba(255, 255, 255, 0.15) 75%,
+      transparent 75%,
+      transparent);
+  background-size: 20px 20px;
+}
+
+/* Animated Stripes */
+.progress-animated {
+  animation: progress-stripes 1s linear infinite;
+}
+
+@keyframes progress-stripes {
+  0% {
+    background-position: 0 0;
+  }
+
+  100% {
+    background-position: 20px 0;
+  }
+}
+
+/* Pulse Animation (for indeterminate state) */
+.progress-pulse {
+  animation: progress-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes progress-pulse {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.6;
+  }
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+
+  .progress-label,
+  .progress-percent {
+    font-size: 0.875rem;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .progress-bar-wrapper {
+    background-color: #374151;
+  }
+
+  .progress-label {
+    color: #d1d5db;
+  }
+
+  .progress-percent {
+    color: #f3f4f6;
+  }
+}

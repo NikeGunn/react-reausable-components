@@ -1,0 +1,152 @@
+/* Table Container */
+.table-container {
+  width: 100%;
+  overflow-x: auto;
+  border-radius: 8px;
+  background-color: white;
+}
+
+/* Base Table */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+}
+
+/* Table Header */
+.table thead {
+  background-color: #f9fafb;
+}
+
+.table th {
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: #374151;
+  border-bottom: 2px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+.table-header-content {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Sortable Headers */
+.table-sortable {
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.2s;
+}
+
+.table-sortable:hover {
+  background-color: #f3f4f6;
+}
+
+.table-sort-icon {
+  color: #9ca3af;
+  font-size: 0.875rem;
+}
+
+/* Table Body */
+.table tbody tr {
+  transition: background-color 0.2s;
+}
+
+.table td {
+  padding: 12px 16px;
+  color: #1f2937;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Striped Rows */
+.table-striped tbody tr:nth-child(even) {
+  background-color: #f9fafb;
+}
+
+/* Hoverable Rows */
+.table-hoverable tbody tr:hover {
+  background-color: #f3f4f6;
+}
+
+/* Clickable Rows */
+.table-row-clickable {
+  cursor: pointer;
+}
+
+.table-row-clickable:hover {
+  background-color: #eff6ff !important;
+}
+
+/* Selected Rows */
+.table-row-selected {
+  background-color: #dbeafe !important;
+}
+
+/* Bordered Table */
+.table-bordered {
+  border: 1px solid #e5e7eb;
+}
+
+.table-bordered th,
+.table-bordered td {
+  border-right: 1px solid #e5e7eb;
+}
+
+.table-bordered th:last-child,
+.table-bordered td:last-child {
+  border-right: none;
+}
+
+/* Checkbox Cell */
+.table-checkbox-cell {
+  width: 40px;
+  text-align: center;
+}
+
+.table-checkbox-cell input[type="checkbox"] {
+  cursor: pointer;
+  width: 16px;
+  height: 16px;
+}
+
+/* Empty State */
+.table-empty {
+  text-align: center;
+  padding: 40px 16px !important;
+  color: #6b7280;
+  font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .table {
+    font-size: 0.875rem;
+  }
+
+  .table th,
+  .table td {
+    padding: 10px 12px;
+  }
+}
+
+/* Action Buttons in Table */
+.table td button {
+  padding: 6px 12px;
+  margin-right: 8px;
+  border: 1px solid #d1d5db;
+  background-color: white;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.875rem;
+  transition: all 0.2s;
+}
+
+.table td button:hover {
+  background-color: #f3f4f6;
+}
+
+.table td button:last-child {
+  margin-right: 0;
+}

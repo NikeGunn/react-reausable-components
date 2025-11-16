@@ -1,0 +1,148 @@
+/* Skeleton Container */
+.skeleton-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Base Skeleton Element */
+.skeleton-element {
+  background-color: #e5e7eb;
+  border-radius: 4px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Variants */
+.skeleton-text {
+  height: 16px;
+  margin-bottom: 8px;
+}
+
+.skeleton-title {
+  height: 28px;
+  margin-bottom: 12px;
+}
+
+.skeleton-rectangular {
+  border-radius: 8px;
+}
+
+.skeleton-circular {
+  border-radius: 50%;
+}
+
+/* Pulse Animation */
+.skeleton-pulse {
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes skeleton-pulse {
+
+  0%,
+  100% {
+    opacity: 1;
+  }
+
+  50% {
+    opacity: 0.5;
+  }
+}
+
+/* Wave Animation */
+.skeleton-wave::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg,
+      transparent,
+      rgba(255, 255, 255, 0.6),
+      transparent);
+  animation: skeleton-wave 1.5s infinite;
+}
+
+@keyframes skeleton-wave {
+  0% {
+    left: -100%;
+  }
+
+  100% {
+    left: 100%;
+  }
+}
+
+/* Card Skeleton */
+.skeleton-card {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+}
+
+.skeleton-card-image {
+  width: 100%;
+  height: 200px;
+  background-color: #e5e7eb;
+}
+
+.skeleton-card-content {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Wave animation for card */
+.skeleton-card.skeleton-wave .skeleton-card-image::before,
+.skeleton-card.skeleton-wave .skeleton-element::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -100%;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg,
+      transparent,
+      rgba(255, 255, 255, 0.6),
+      transparent);
+  animation: skeleton-wave 1.5s infinite;
+}
+
+.skeleton-card.skeleton-wave .skeleton-card-image {
+  position: relative;
+  overflow: hidden;
+}
+
+/* Pulse animation for card */
+.skeleton-card.skeleton-pulse .skeleton-card-image,
+.skeleton-card.skeleton-pulse .skeleton-element {
+  animation: skeleton-pulse 1.5s ease-in-out infinite;
+}
+
+/* Dark Mode Support */
+@media (prefers-color-scheme: dark) {
+  .skeleton-element {
+    background-color: #374151;
+  }
+
+  .skeleton-card-image {
+    background-color: #374151;
+  }
+
+  .skeleton-card {
+    background-color: #1f2937;
+    border-color: #374151;
+  }
+
+  .skeleton-wave::before,
+  .skeleton-card.skeleton-wave .skeleton-card-image::before,
+  .skeleton-card.skeleton-wave .skeleton-element::before {
+    background: linear-gradient(90deg,
+        transparent,
+        rgba(255, 255, 255, 0.1),
+        transparent);
+  }
+}

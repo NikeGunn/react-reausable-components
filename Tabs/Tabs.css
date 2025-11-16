@@ -1,0 +1,122 @@
+.tabs-container {
+  width: 100%;
+}
+
+.tabs-header {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 20px;
+}
+
+.tab-button {
+  background: none;
+  border: none;
+  padding: 12px 24px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #6b7280;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.tab-icon {
+  font-size: 1.2rem;
+}
+
+/* Default Style */
+.tabs-default {
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.tabs-default .tab-button {
+  border-bottom: 2px solid transparent;
+  margin-bottom: -2px;
+}
+
+.tabs-default .tab-button:hover {
+  color: #3b82f6;
+  border-bottom-color: #93c5fd;
+}
+
+.tabs-default .tab-button.active {
+  color: #3b82f6;
+  border-bottom-color: #3b82f6;
+}
+
+/* Pills Style */
+.tabs-pills {
+  border-bottom: none;
+}
+
+.tabs-pills .tab-button {
+  border-radius: 8px;
+  background-color: transparent;
+}
+
+.tabs-pills .tab-button:hover {
+  background-color: #f3f4f6;
+  color: #1f2937;
+}
+
+.tabs-pills .tab-button.active {
+  background-color: #3b82f6;
+  color: white;
+}
+
+/* Underline Style */
+.tabs-underline {
+  border-bottom: 1px solid #e5e7eb;
+  position: relative;
+}
+
+.tabs-underline .tab-button {
+  position: relative;
+}
+
+.tabs-underline .tab-button::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-color: #3b82f6;
+  transform: scaleX(0);
+  transition: transform 0.3s ease;
+}
+
+.tabs-underline .tab-button:hover {
+  color: #3b82f6;
+}
+
+.tabs-underline .tab-button.active {
+  color: #3b82f6;
+}
+
+.tabs-underline .tab-button.active::after {
+  transform: scaleX(1);
+}
+
+/* Tab Content */
+.tabs-content {
+  padding: 20px 0;
+}
+
+.tab-panel {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

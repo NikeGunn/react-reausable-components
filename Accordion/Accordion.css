@@ -1,0 +1,64 @@
+.accordion {
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.accordion-item {
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.accordion-item:last-child {
+  border-bottom: none;
+}
+
+.accordion-header {
+  width: 100%;
+  padding: 16px 20px;
+  background-color: white;
+  border: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #1f2937;
+  transition: background-color 0.2s;
+  text-align: left;
+}
+
+.accordion-header:hover {
+  background-color: #f9fafb;
+}
+
+.accordion-header.active {
+  background-color: #f3f4f6;
+}
+
+.accordion-icon {
+  transition: transform 0.3s ease;
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.accordion-icon.open {
+  transform: rotate(180deg);
+}
+
+.accordion-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.accordion-content.open {
+  max-height: 1000px;
+  /* Adjust based on content */
+}
+
+.accordion-content-inner {
+  padding: 16px 20px;
+  color: #4b5563;
+  line-height: 1.6;
+}

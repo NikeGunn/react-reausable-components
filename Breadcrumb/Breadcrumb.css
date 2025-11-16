@@ -1,0 +1,127 @@
+/* Breadcrumb Container */
+.breadcrumb {
+  margin-bottom: 20px;
+}
+
+/* Breadcrumb List */
+.breadcrumb-list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 8px;
+  font-size: 0.95rem;
+}
+
+/* Breadcrumb Item */
+.breadcrumb-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Breadcrumb Link */
+.breadcrumb-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #3b82f6;
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.breadcrumb-link:hover {
+  background-color: #eff6ff;
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.breadcrumb-link:focus {
+  outline: 2px solid #3b82f6;
+  outline-offset: 2px;
+}
+
+/* Breadcrumb Text (Non-clickable) */
+.breadcrumb-text {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #6b7280;
+  padding: 4px 8px;
+}
+
+/* Current Page */
+.breadcrumb-current {
+  color: #1f2937;
+  font-weight: 500;
+}
+
+/* Separator */
+.breadcrumb-separator {
+  color: #9ca3af;
+  user-select: none;
+  font-size: 0.9em;
+}
+
+/* Icon */
+.breadcrumb-icon {
+  display: flex;
+  align-items: center;
+  font-size: 1.1em;
+}
+
+/* Responsive */
+@media (max-width: 640px) {
+  .breadcrumb-list {
+    font-size: 0.875rem;
+  }
+
+  .breadcrumb-link,
+  .breadcrumb-text {
+    padding: 2px 6px;
+  }
+}
+
+/* Truncate long text on mobile */
+@media (max-width: 480px) {
+
+  .breadcrumb-link,
+  .breadcrumb-text {
+    max-width: 120px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  .breadcrumb-current {
+    max-width: 150px;
+  }
+}
+
+/* Dark mode support */
+@media (prefers-color-scheme: dark) {
+  .breadcrumb-link {
+    color: #60a5fa;
+  }
+
+  .breadcrumb-link:hover {
+    background-color: #1e3a8a;
+    color: #93c5fd;
+  }
+
+  .breadcrumb-text {
+    color: #9ca3af;
+  }
+
+  .breadcrumb-current {
+    color: #f3f4f6;
+  }
+
+  .breadcrumb-separator {
+    color: #6b7280;
+  }
+}

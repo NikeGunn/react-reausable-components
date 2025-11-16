@@ -1,0 +1,78 @@
+.pagination {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.pagination-btn {
+  border: 1px solid #d1d5db;
+  background-color: white;
+  color: #374151;
+  cursor: pointer;
+  transition: all 0.2s;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;
+}
+
+.pagination-btn:hover:not(:disabled):not(.dots) {
+  background-color: #f3f4f6;
+  border-color: #9ca3af;
+}
+
+.pagination-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.pagination-btn.active {
+  background-color: #3b82f6;
+  border-color: #3b82f6;
+  color: white;
+}
+
+.pagination-btn.active:hover {
+  background-color: #2563eb;
+}
+
+.pagination-btn.dots {
+  border: none;
+  background: none;
+  cursor: default;
+  pointer-events: none;
+}
+
+/* Sizes */
+.pagination-small .pagination-btn {
+  min-width: 28px;
+  height: 28px;
+  padding: 0 8px;
+  font-size: 0.8rem;
+}
+
+.pagination-medium .pagination-btn {
+  min-width: 36px;
+  height: 36px;
+  padding: 0 10px;
+  font-size: 0.9rem;
+}
+
+.pagination-large .pagination-btn {
+  min-width: 44px;
+  height: 44px;
+  padding: 0 12px;
+  font-size: 1rem;
+}
+
+/* Navigation Buttons (First, Last, Prev, Next) */
+.pagination-btn:first-child,
+.pagination-btn:last-child,
+.pagination-btn:nth-child(2),
+.pagination-btn:nth-last-child(2) {
+  font-weight: 600;
+  font-size: 1.2em;
+}
